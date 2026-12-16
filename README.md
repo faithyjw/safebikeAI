@@ -1,5 +1,7 @@
 # AI-Singapore-Hackathon
-
+<p align="center">
+  <img src="aisg21.jpg" width="500">
+</p>
 Using PeekingDuck from AISingapore's Bricks.
 
 Input: Webcam (if you are doing it on the computer); Model: "hr net" and "mtcnn"; Output: CLI or Terminal.
